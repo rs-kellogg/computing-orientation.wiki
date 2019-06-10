@@ -1,1 +1,0 @@
-https://www.kellogg.northwestern.edu/rs/computing/kellogg-data-center.aspx
