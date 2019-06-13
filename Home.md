@@ -10,9 +10,9 @@ KLC is a part of the [Quest](https://www.it.northwestern.edu/research/user-servi
 
 https://www.kellogg.northwestern.edu/rs/computing/kellogg-linux-cluster/connecting.aspx#browser
 
+Here's a screenshot of what you should see when you follow that link:
 
 <kbd>
-Here's a screenshot of what you should see when you follow that link:
   <img src="https://github.com/rs-kellogg/computing-orientation/blob/master/images/FastX-screenshot-1.png">
 </kbd>
 
