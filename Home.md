@@ -6,7 +6,7 @@
 
 ## Logging on to KLC
 
-KLC is a part of the [Quest](https://www.it.northwestern.edu/research/user-services/quest/) High Performance Computing Cluster, with dedicated resources for the Kellogg community. More information on KLC can be found [here](https://www.kellogg.northwestern.edu/rs/computing/kellogg-linux-cluster.aspx). We'll learn more about KLC later in the workshop, for now our goal is simply to log on and open up a terminal window. There are various [ways](https://www.kellogg.northwestern.edu/rs/computing/kellogg-linux-cluster/connecting.aspx) to do this, here we will use the FastX Web Browser Client:
+The Kellogg Linux Cluster ([KLC](https://www.kellogg.northwestern.edu/rs/computing/kellogg-linux-cluster.aspx)) is a part of the [Quest](https://www.it.northwestern.edu/research/user-services/quest/) High Performance Computing Cluster, with dedicated resources for the Kellogg community. We'll learn more about KLC later in the workshop, for now our goal is simply to log on and open up a terminal window. There are various [ways](https://www.kellogg.northwestern.edu/rs/computing/kellogg-linux-cluster/connecting.aspx) to do this, here we will use the FastX Web Browser Client:
 
 https://www.kellogg.northwestern.edu/rs/computing/kellogg-linux-cluster/connecting.aspx#browser
 
@@ -16,7 +16,7 @@ Here's a screenshot of what you should see when you follow that link:
   <img src="https://github.com/rs-kellogg/computing-orientation/blob/master/images/FastX-screenshot-1.png">
 </kbd>
 
-Click on one of these links (if by some chance one doesn't seem to work, just try one of the other ones). You should get the following screen, where you will enter your netid and password. The click on the "Log In" button:
+Click on one of these links (if by some chance one doesn't seem to work, just try one of the other ones). You should get the following screen, where you will enter your netid and password. Click on the "Log In" button:
 
 <kbd>
   <img src="https://github.com/rs-kellogg/computing-orientation/blob/master/images/FastX-screenshot-2.png">
@@ -28,7 +28,7 @@ You will arrive at a screen that looks like this one. Click on the "Launch Sessi
   <img src="https://github.com/rs-kellogg/computing-orientation/blob/master/images/FastX-screenshot-3.png">
 </kbd>
 
-You will have the choice of launching various apps. For now, we will launch a "GNOME Desktop". Click on "GNOME Desktop" to highlight it, then click on the "Launch" button:
+Here you will have the choice of launching various applications. For now, we will launch a "GNOME Desktop" session. Click on "GNOME Desktop" to highlight it, then click on the "Launch" button:
 
 <kbd>
   <img src="https://github.com/rs-kellogg/computing-orientation/blob/master/images/FastX-screenshot-4.png">
@@ -52,7 +52,7 @@ You have now started a terminal window, which is running the bash shell. The ful
 
 ## Cloning the Git Repository
 
-The next step will involve typing some commands into the terminal window you opened on the GNOME Desktop. The goal is to create a copy of this git repository in your home directory on KLC. You will learn more about Git in the Reproducible Research section of this workshop, but for now our goal is to simply make the copy.
+The next step will involve typing some commands into the terminal window you opened on the GNOME Desktop. The goal is to create a copy of this current Git repository in your home directory on KLC. You will learn more about Git in the Reproducible Research section of this workshop, but for now our goal is to simply make this copy. 
 
 This is simply achieved by typing the following command in the terminal window, and then hitting the "return" or "enter" key on your keyboard:
 
