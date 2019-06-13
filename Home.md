@@ -28,17 +28,25 @@ You will arrive at a screen that looks like this one. Click on the "Launch Sessi
   <img src="https://github.com/rs-kellogg/computing-orientation/blob/master/images/FastX-screenshot-3.png">
 </kbd>
 
+You will have the choice of launching various apps. For now, we will launch a "GNOME Desktop". Click on "GNOME Desktop" to highlight it, then click on the "Launch" button:
+
 <kbd>
   <img src="https://github.com/rs-kellogg/computing-orientation/blob/master/images/FastX-screenshot-4.png">
 </kbd>
+
+A GNOME Desktop session will launch in your web browser. Congratulations! You're on KLC. Now the fun can begin.
 
 <kbd>
   <img src="https://github.com/rs-kellogg/computing-orientation/blob/master/images/FastX-screenshot-5.png">
 </kbd>
 
+On the upper left corner, there is a red hat icon. Click on this and you will see a launch bar on the left side of the screen with various options. Click on the "terminal" option, which is a black square with a white border.
+
 <kbd>
   <img src="https://github.com/rs-kellogg/computing-orientation/blob/master/images/FastX-screenshot-6.png">
 </kbd>
+
+You have now started a terminal window, which is running the bash shell. The full power of KLC is now at your fingertips!
 
 <a name="clone"/>
 
