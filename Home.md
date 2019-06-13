@@ -16,6 +16,26 @@ Here's a screenshot of what you should see when you follow that link:
   <img src="https://github.com/rs-kellogg/computing-orientation/blob/master/images/FastX-screenshot-1.png">
 </kbd>
 
+<kbd>
+  <img src="https://github.com/rs-kellogg/computing-orientation/blob/master/images/FastX-screenshot-2.png">
+</kbd>
+
+<kbd>
+  <img src="https://github.com/rs-kellogg/computing-orientation/blob/master/images/FastX-screenshot-3.png">
+</kbd>
+
+<kbd>
+  <img src="https://github.com/rs-kellogg/computing-orientation/blob/master/images/FastX-screenshot-4.png">
+</kbd>
+
+<kbd>
+  <img src="https://github.com/rs-kellogg/computing-orientation/blob/master/images/FastX-screenshot-5.png">
+</kbd>
+
+<kbd>
+  <img src="https://github.com/rs-kellogg/computing-orientation/blob/master/images/FastX-screenshot-6.png">
+</kbd>
+
 <a name="clone"/>
 
 ## Cloning the Git Repository
