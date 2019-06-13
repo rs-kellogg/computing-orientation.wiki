@@ -16,6 +16,8 @@ Here's a screenshot of what you should see when you follow that link:
   <img src="https://github.com/rs-kellogg/computing-orientation/blob/master/images/FastX-screenshot-1.png">
 </kbd>
 
+Click on one of these links (if by some chance one doesn't seem to work, just try one of the other ones). You should get the following screen, where you will enter your netid and password. The click on the "Log In" button:
+
 <kbd>
   <img src="https://github.com/rs-kellogg/computing-orientation/blob/master/images/FastX-screenshot-2.png">
 </kbd>
