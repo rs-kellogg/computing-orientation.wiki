@@ -62,3 +62,11 @@ This is simply achieved by typing the following command in the terminal window, 
 <kbd>
   <img src="https://github.com/rs-kellogg/computing-orientation/blob/master/images/Git-screenshot-1.png">
 </kbd>
+
+You'll see some messages printed to your terminal screen similar to those in the screenshot. To enter into the copy of the repository you've just made, type in the following command:
+
+```console
+[wkt406@klc01 ~]$ cd computing-orientation
+```
+
+Congrats! You're ready to go.
