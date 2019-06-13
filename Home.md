@@ -22,6 +22,8 @@ Click on one of these links (if by some chance one doesn't seem to work, just tr
   <img src="https://github.com/rs-kellogg/computing-orientation/blob/master/images/FastX-screenshot-2.png">
 </kbd>
 
+You will arrive at a screen that looks like this one. Click on the "Launch Session" button:
+
 <kbd>
   <img src="https://github.com/rs-kellogg/computing-orientation/blob/master/images/FastX-screenshot-3.png">
 </kbd>
