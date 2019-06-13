@@ -52,3 +52,13 @@ You have now started a terminal window, which is running the bash shell. The ful
 
 ## Cloning the Git Repository
 
+The next step will involve typing some commands into the terminal window you opened on the GNOME Desktop. The goal is to create a copy of this git repository in your home directory on KLC. You will learn more about Git in the Reproducible Research section of this workshop, but for now our goal is to simply make the copy.
+
+This is simply achieved by typing the following command in the terminal window, and then hitting the "return" or "enter" key on your keyboard:
+
+```console
+[wkt406@klc01 ~]$ git clone https://github.com/rs-kellogg/computing-orientation.git
+```
+<kbd>
+  <img src="https://github.com/rs-kellogg/computing-orientation/blob/master/images/Git-screenshot-1.png">
+</kbd>
